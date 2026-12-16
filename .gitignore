@@ -1,0 +1,8 @@
+# Compiled executables
+*.out
+*.exe
+a.out
+
+# Ignore extensionless binaries in this folder
+Two pointer/*
+!Two pointer/*.cpp
