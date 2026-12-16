@@ -13,3 +13,8 @@ int main(){
     cout<<k;
     return 0;
 }
+
+//time complexity-> O(N)
+//space complexity-> O(1)
+//approach used-> two pointer 
+//other approaches-> nested loops: O(N^2); another vector: SC: O(N).
