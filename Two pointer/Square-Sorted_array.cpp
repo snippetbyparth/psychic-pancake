@@ -78,7 +78,7 @@ public:
         return result;
     }
 };
-
+// In this approach I have used only one vector and used three pointer i=0 and j= nums.size()-1 and k=nums.size()-1; i and j for nums vector and k for result vector, i and j will iterate over nums and k will put the element at result vector from last position.
 int main(){
     return 0;
 }
