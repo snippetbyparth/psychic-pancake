@@ -11,6 +11,8 @@ public:
             if(i>0 && nums[i]==nums[i-1]){
                 continue;
             }
+            if(nums[i]+ nums[i+1]+nums[i+2]>0){break;}
+            if(nums[i]+nums[n-1]+nums[n-2]<0){continue;}
             int k=nums.size()-1;
             int j= i+1;
             while(j<k){
