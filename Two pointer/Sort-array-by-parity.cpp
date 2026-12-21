@@ -37,6 +37,8 @@ public:
     }
 };
 
+//this one has better time complexity 
+
 int main(){
     return 0;
 }
