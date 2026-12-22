@@ -14,13 +14,38 @@ int main(){
                 skip_counter_s++;
                 i--;
             }
+            else if(skip_counter_s>0){
+                skip_counter_s--;
+                i--;
+            }
+            else{
+                break;
+            }
         }
         while(j>=0){
             if(t[j]=='#'){
                 skip_counter_t++;
                 j--;
             }
+            else if(skip_counter_t>0){
+                skip_counter_t--;
+                j--;
+            }
+            else{break;}
         }
-        
-    }
+        if(i<0 && j<0){
+            cout<<"true";
+        }
+        else if{
+            if(i<0 || j<0){cout<<"false";}
+        }
+        else if(s[i]!=t[j]){
+                cout<<"break";
+                break;
+            }
+        else{
+                i--;
+                j--;
+            }
+        }
 }
