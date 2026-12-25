@@ -35,3 +35,6 @@ public:
         return result;
     }
 };
+
+
+//made the solution myself again. felt good
