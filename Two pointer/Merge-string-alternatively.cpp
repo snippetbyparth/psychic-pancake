@@ -52,3 +52,5 @@ public:
 };
 
 //uses 1 pointer and 1 loop instead of 2 pointer and 3 loops 
+
+//is there a better approach to this problem? gotta think about it
