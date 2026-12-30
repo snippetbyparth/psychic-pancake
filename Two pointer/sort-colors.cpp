@@ -34,7 +34,5 @@ int main(){
     vector<int> nums= {2,0,2,1,1,0};
     Solution sol;
     sol.sortColors(nums);
-    
-    
     return 0;
 }
