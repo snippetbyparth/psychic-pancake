@@ -5,12 +5,32 @@ class Solution {
 public:
     string reverseWords(string s) {
         string m="";
+        int temp=s.length()-1;
         int right= s.length()-1;
-        while(s[right]!=' '){
+
+        while(right>=0){
+            while(right>=0 && s[right]==' '){
+                right--;
+            }
+
+            if(right<0){break;}
+
+            temp=right;
+
+            while(right>=0 && s[right]!=' '){
+                right--;
+            }
+
+            if(!m.empty()){
+                m.push_back(' ');
+            }
+
+            for(int i=right+1; i<=temp; i++){
+                m.push_back(s[i]);
+            }
             right--;
-        }
-        for(int i=right; i<s.length(); i++){
-            m.push_back(s[i]);
+            temp=right;
+
         }
         return m;
     }
