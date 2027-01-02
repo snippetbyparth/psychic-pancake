@@ -31,7 +31,29 @@ public:
     }
 };
 
-
+class Solution {
+public:
+    bool isVowel(char ch){
+            return ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u';
+        }
+    int maxVowels(string s, int k) {
+        int count=0;
+        int result=0;
+        for(int i= 0; i<s.length(); i++){
+            if(isVowel(s[i])){count++;}
+            if(i>=k){
+                if(isVowel(s[i-k])){count--;}
+            }
+            if(i>=k-1){
+                result=max(result,count);
+            }
+            if(result==k){
+                return k;
+            }
+        }
+        return result;
+    }
+};
 
 int main(){
     return 0;
